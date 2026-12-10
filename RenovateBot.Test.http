@@ -1,0 +1,11 @@
+@RenovateBot.Test_HostAddress = http://localhost:5290
+
+GET {{RenovateBot.Test_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{RenovateBot.Test_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
